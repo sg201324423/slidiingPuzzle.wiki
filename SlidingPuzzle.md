@@ -5,4 +5,8 @@ SlidingPuzzle is a very simple game using numbers. Size of puzzle is 4*4. By mov
 
 # Roadmap
 ## 1. Development Planning
+![](https://github.com/sg201324423/slidiingPuzzle/blob/master/%EA%B3%84%ED%9A%8D.png?raw=true)
+
+## 2. Progress by version
+
 
